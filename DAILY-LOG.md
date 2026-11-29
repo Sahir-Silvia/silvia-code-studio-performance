@@ -42,3 +42,13 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number in `REPORT.md` was redacted before upload; no credential in any uploaded file.
 - **PERFORMANCE.md:** no change — an indicator adds no profit row.
 - **Next:** complete private repo `crash-m1-ema-cross-v36` — add `tester-results/` (15 files) + 2 extra root reports (29 Nov).
+
+## 2026-11-29 — Day 6
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — the only `.mq5`/`.ex5` modified since 28 Nov are the same article project-v5 diagnostic scripts (HelloLinux, CompileCheck, 28 Nov, no backtest, no trading code). **Nothing appended to the queue.**
+- **Private repo `crash-m1-ema-cross-v36` completed:** added `tester-results/` (15 files: tester exports for all three verified v3.6 settings, MFE analysis, v3.6.3 optimisation grids) + 2 root backtest reports.
+  - EMA 1 / SMA 55: **+$324.27, 1,309 trades, 54.55% win, PF 1.176, MaxDD $173.66** (in-sample only). Best expectancy of the trio (+$0.2477/trade) but highest MaxDD.
+  - EMA 191 / SMA 66: **+$283.22, 2,541 trades, 64.34% win, PF 1.110, MaxDD $148.46** (in-sample only).
+  - Winning setting unchanged: EMA 152 / SMA 7, **+$358.52 laptop / +$351.76 VM, 6,829 trades, 72.05% win, PF 1.101, MaxDD $121.10**.
+- **PERFORMANCE.md:** no change — the Crash M1 rows were already in the table since Day 1.
+- **Next:** complete private repo `gold-m30-combo10-flip-v45` — add `tester-results/` (7 files) (30 Nov).
