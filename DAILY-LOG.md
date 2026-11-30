@@ -52,3 +52,11 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Winning setting unchanged: EMA 152 / SMA 7, **+$358.52 laptop / +$351.76 VM, 6,829 trades, 72.05% win, PF 1.101, MaxDD $121.10**.
 - **PERFORMANCE.md:** no change — the Crash M1 rows were already in the table since Day 1.
 - **Next:** complete private repo `gold-m30-combo10-flip-v45` — add `tester-results/` (7 files) (30 Nov).
+
+## 2026-11-30 — Day 7
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 29 Nov. The only recent files are the same article project-v5 diagnostic scripts (no .ex5, no backtest). **Nothing appended to the queue.**
+- **Private repo `gold-m30-combo10-flip-v45` completed:** added `tester-results/` (7 files: per-trade, daily and signals CSVs for H1 + H2 2026) + updated root README with the tester-results row.
+  - XAUUSDmicro M30, 2026, $10,000: **+$216.02, 429 trades, 44.99% win, PF 1.355, MaxDD $38.65** (in-sample only). CSV cross-check: 213 H1 trades, pl +$159.32; 216 H2 trades, pl +$56.70 — sums match the backtest report exactly.
+- **PERFORMANCE.md:** no change — the Gold M30 row (+$216.02, 429 trades, MaxDD $38.65) was already in the table since Day 1.
+- **Next:** Private repo `chart-info-panel` (1 Dec).
