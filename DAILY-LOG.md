@@ -60,3 +60,13 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - XAUUSDmicro M30, 2026, $10,000: **+$216.02, 429 trades, 44.99% win, PF 1.355, MaxDD $38.65** (in-sample only). CSV cross-check: 213 H1 trades, pl +$159.32; 216 H2 trades, pl +$56.70 — sums match the backtest report exactly.
 - **PERFORMANCE.md:** no change — the Gold M30 row (+$216.02, 429 trades, MaxDD $38.65) was already in the table since Day 1.
 - **Next:** Private repo `chart-info-panel` (1 Dec).
+
+
+## 2026-12-01 — Day 8
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 30 Nov. The only recent files are the same article project-v5 diagnostic scripts (HelloLinux, CompileCheck, 28 Nov, no backtest, no trading code). **Nothing appended to the queue.**
+- **Private repo #7 uploaded:** `chart-info-panel` (Private) — Steadymove Chart Info Panel v1.05 indicator, with `.mq5`, `.ex5`, `description.md`, logo, 5 panel-crop screenshots and the full build & test report.
+  - Compile 0 errors / 0 warnings, 1883 ms, cpu='AVX2 + FMA3' (MetaEditor F7, Wine 11.6, 24 Nov 2026). Terminal-tested: ATR shift-1 H1 106.1 / M5 22.3 / M1 11.1 pts; orphan regression 11/11 PASS; GMT battery 39/39 on three host timezones; all four corners verified live. Indicator, not an EA — no backtest, no profit claim.
+  - Still owed: live-feed countdown ticking (demo login failed 3x on 25 Nov, not faked). Demo account number in `REPORT.md` redacted before upload; no credential in any uploaded file.
+- **PERFORMANCE.md:** no change — an indicator adds no profit row.
+- **Next:** Private repo `combo10-step-m1-indicator-v131` (2 Dec).
