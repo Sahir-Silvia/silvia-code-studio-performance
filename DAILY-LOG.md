@@ -79,7 +79,4 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number in the test report was redacted before upload; no credential in any uploaded file.
 - **PERFORMANCE.md:** no change — an indicator adds no profit row.
 - **Next:** Private repo `ema-ea-universal-v16` (3 Dec).
-
-
-
-
+- 
