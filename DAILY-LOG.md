@@ -70,3 +70,16 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Still owed: live-feed countdown ticking (demo login failed 3x on 25 Nov, not faked). Demo account number in `REPORT.md` redacted before upload; no credential in any uploaded file.
 - **PERFORMANCE.md:** no change — an indicator adds no profit row.
 - **Next:** Private repo `combo10-step-m1-indicator-v131` (2 Dec).
+
+## 2026-12-02 — Day 9
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 1 Dec 2026. **Nothing appended to the queue.**
+- **Private repo #7 uploaded:** `combo10-step-m1-indicator-v131` (Private) — Combo10 Step M1 indicator v1.3.1, with `.mq5`, `.ex5`, v1.3 build report, v1.3.1 fix note, and the non-repaint test report.
+  - Compile 0 errors / 0 warnings, 1678 ms; non-repaint proven on v1.1 engine (102,189 signals reproduced bit-for-bit over 1,000,221 bars); speed fix: Boom 500 M1 999,071 bars in **0.8 s vs 6.0 s (~7.5×)**, signals identical (BUY 0 / SELL 3). Indicator, not an EA — no backtest, no profit claim; **no profitable edge found** on Step/Crash/Boom; Step preset disabled.
+  - Note: the demo account number in the test report was redacted before upload; no credential in any uploaded file.
+- **PERFORMANCE.md:** no change — an indicator adds no profit row.
+- **Next:** Private repo `ema-ea-universal-v16` (3 Dec).
+
+
+
+
