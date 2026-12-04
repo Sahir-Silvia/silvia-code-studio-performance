@@ -79,4 +79,15 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number in the test report was redacted before upload; no credential in any uploaded file.
 - **PERFORMANCE.md:** no change — an indicator adds no profit row.
 - **Next:** Private repo `ema-ea-universal-v16` (3 Dec).
-- 
+
+## 2026-12-04 — Day 10
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 2 Dec. The only recent `.mq5` files are the 4 diagnostic scripts for the MQL5 tester-report article series (ExportSummary, PFWinCheck, DrawdownWalk, RecoveryCheck, 3 Dec, no `.ex5`, no backtest, diagnostics excluded per inventory rules). **Nothing appended to the queue.**
+- **Private repo #7 uploaded:** `ema-ea-universal-v16` (Private) — EMA EA Universal v1.6 (windowed AND, 10 bars), with `.mq5`, `.ex5`, defaults doc, compile report, GPT review, correction log, 6 backtest reports (filter ON + filter OFF), EURUSD sweep report, and `tester-results/` (6 tester configs + 6 log excerpts).
+  - Compile 0 errors / 0 warnings, 2849 ms, cpu AVX2 + FMA3 (MetaEditor F7, Wine 11.6).
+  - At DEFAULT settings (1% move filter ON) v1.6 does NOT win: EURUSD M1 0 trades ($0.00 — no ≥1% M1 candle in the year); XAUUSD M1 2 trades, 0 wins, **−$345.92**; XAUUSDmicro M1 2 trades, 0 wins, **−$393.46** (in-sample only).
+  - With the 1% filter OFF: XAUUSD M1 81 trades, 34 wins, **+$803.43**, PF 1.11, MaxDD $1,910.04 — first profitable run of the EMA EA project, but a thin edge (net/DD 0.42). XAUUSDmicro M1 +$491.18, PF 1.06, MaxDD $2,157.80. EURUSD M1 filter OFF: 21 trades, balance −$290.91 (deal P/L +$49.36, swap −$340.27 on up to 43-day holds).
+  - EURUSD sweep best: SL 1.0% / TP 2.0% (sltp1020) +$436.75, 14 trades, PF 1.57, MaxDD $805.41.
+  - Note: the demo account number in the backtest reports was redacted before upload; no credential in any uploaded file. No `.set` file exists for this EA — the defaults doc is the settings reference.
+- **PERFORMANCE.md:** added the XAUUSD M1 filter-OFF row (+$803.43, thin-edge caveat) to Verified winners and the defaults-lose row to Recorded failures.
+- **Next:** Private repo #8 `mt5-on-linux-wine-install-guide` (5 Dec).
