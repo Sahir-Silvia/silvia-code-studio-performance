@@ -91,3 +91,12 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number in the backtest reports was redacted before upload; no credential in any uploaded file. No `.set` file exists for this EA — the defaults doc is the settings reference.
 - **PERFORMANCE.md:** added the XAUUSD M1 filter-OFF row (+$803.43, thin-edge caveat) to Verified winners and the defaults-lose row to Recorded failures.
 - **Next:** Private repo #8 `mt5-on-linux-wine-install-guide` (5 Dec).
+
+## 2026-12-05 — Day 11
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 3 Dec. The only recent `.mq5` files are the 4 diagnostic scripts for the MQL5 tester-report article series (ExportSummary, PFWinCheck, DrawdownWalk, RecoveryCheck, 3 Dec, no `.ex5`, no backtest, diagnostics excluded per inventory rules). **Nothing appended to the queue.**
+- **Private repo #8 uploaded:** `mt5-on-linux-wine-install-guide` (Private) — full MT5-on-Linux procedure (Wine 11.6, MT5 build 6295), with README (12-step procedure), the Roman Urdu zero-to-end guide, the recovery guide, 2 launch scripts and 2 tester configs.
+  - Verified 2 Nov 2026: terminal + MetaEditor launch (no debugger dialog — Wine 11.6 first success after 5/5 vanilla Wine versions failed identically); GUI compile F7: Wine116Test 0 errors / 0 warnings, 762 ms, cpu='AVX2 + FMA3'; Strategy Tester auto-start, Test passed (2000 ticks, 507 bars, final balance 10000.00 USD, trade-free test EA). Prefix re-checked 5 Dec 2026: 2,180 files / 1,079,706,697 bytes; Wine 11.6 confirmed. Docs repo — no EA, no backtest, no profit claim.
+  - Note: the demo account number was redacted to `<your-demo-login>` in all 3 files that contained it; no credential in any uploaded file. Official installer + Wine tarball NOT uploaded (download + SHA256-verify per the guide).
+- **PERFORMANCE.md:** no change — a guide adds no profit row.
+- **Next:** archive families (clearly labelled losing/untested) — SR Reverse first, one per day, same rule.
