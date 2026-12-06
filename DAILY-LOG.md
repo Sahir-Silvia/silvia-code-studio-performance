@@ -110,8 +110,3 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number was redacted to `<your-demo-login>` in all 14 report files that contained it; no credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
 - **PERFORMANCE.md:** no change — an archive adds no profit row.
 - **Next:** archive family SuperTrend (7 Dec).
-
-
-
-
-
