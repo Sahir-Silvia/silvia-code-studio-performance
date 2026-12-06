@@ -100,3 +100,18 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number was redacted to `<your-demo-login>` in all 3 files that contained it; no credential in any uploaded file. Official installer + Wine tarball NOT uploaded (download + SHA256-verify per the guide).
 - **PERFORMANCE.md:** no change — a guide adds no profit row.
 - **Next:** archive families (clearly labelled losing/untested) — SR Reverse first, one per day, same rule.
+
+## 2026-12-06 — Day 12
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 5 Dec 2026. **Nothing appended to the queue.**
+- **Private repo #9 uploaded:** `sr-reverse-ea-archive` (Private) — SR Reverse EA family v1.2–v2.6, clearly labelled ARCHIVE / ALL LOSING, pattern search closed. 27 root files (README + 13 `.mq5` + 13 `.ex5`) + `reports/` (33 backtest reports + 13 compile reports, all 0 errors / 0 warnings).
+  - Every version lost overall: v1.5 −$9,062.76 / −$9,964.17; v2.0 −$530.62 (68.24% win — "win rate is high and the runs STILL lose"); v2.4 Crash OOS −$947.32; v2.5 Boom OOS **−$3,138.13** (27,912 trades — "LAST untested lead … STOP here"); v2.6 base run −$282.20. Best: none. v1.4's in-window positives (Crash BUY ONLY +$2,562.56, Boom SELL ONLY +$3,703.82) are narrow in-window runs, not a working strategy.
+  - Excluded deliberately: v1.0 (first EA, per Sir's order), v1.1/v1.3 (source-only, never compiled), v2.1 source (file does not exist — its backtest report is included).
+  - Note: the demo account number was redacted to `<your-demo-login>` in all 14 report files that contained it; no credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
+- **PERFORMANCE.md:** no change — an archive adds no profit row.
+- **Next:** archive family SuperTrend (7 Dec).
+
+
+
+
+
