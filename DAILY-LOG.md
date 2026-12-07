@@ -110,3 +110,15 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number was redacted to `<your-demo-login>` in all 14 report files that contained it; no credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
 - **PERFORMANCE.md:** no change — an archive adds no profit row.
 - **Next:** archive family SuperTrend (7 Dec).
+
+## 2026-12-07 — Day 13
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 6 Dec 2026. The only recent files are run-log `.md` files (Toto, Value Shop, MQL5 hourly log), no new code. **Nothing appended to the queue.**
+- **Private repo #10 uploaded:** `supertrend-ea` (Private) — SuperTrend EA family v1.0 / v1.1 / v1.1-Gold, clearly labelled ARCHIVE / ALL LOSING. 16 root files (README + 3 `.mq5` + 3 `.ex5` + least-loss `.set` + 7 reports + matrix summary) + `tester-results/` (61 per-run JSONs).
+  - v1.0 Step Index, all 5 TFs lose: M5 least-loss −$150.10 (2,516 trades, 37.72% win, PF 0.984, MaxDD $672.20); M1 worst −$2,379.10 (13,569 trades). Compile 0 errors / 0 warnings, 1240 ms.
+  - v1.1 PC/LC grid ("qatra qatra"), 36 combos, M1/M5/M15: NOT ONE profitable — best M15 PC $0.30 / LC OFF −$136.20; user's combo (M1 PC $0.30 / LC $0.50) −$2,316.50, loss-close fires 59% vs 41% profit-close.
+  - v1.1-Gold matrix (24 cells): best Gold M15 +$95.74 (489 trades, PF 1.143); total −$11,225.10 — thin single cells, no edge claimed.
+  - MFE: 91.43% of losing trades had first been at least 2 points in profit; 58% of M5 trades showed more than $5 open profit yet still lost.
+  - Note: v1.1 and v1.1-Gold are DIFFERENT builds sharing a version number — the README carries the filename warning. No credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
+- **PERFORMANCE.md:** no change — an archive adds no profit row.
+- **Next:** archive family Universal Trend Scalper (8 Dec).
