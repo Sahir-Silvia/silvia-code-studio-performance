@@ -122,3 +122,15 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: v1.1 and v1.1-Gold are DIFFERENT builds sharing a version number — the README carries the filename warning. No credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
 - **PERFORMANCE.md:** no change — an archive adds no profit row.
 - **Next:** archive family Universal Trend Scalper (8 Dec).
+
+
+## 2026-12-08 — Day 14
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/`, `universal-trend-scalper/`, `strategy-lab/`, `nova-strategy/`, `sr-ea/`, `market-structure-strategy/`, `mt5-desktop/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 7 Dec 2026. **Nothing appended to the queue.**
+- **Private repo #13 uploaded:** `universal-trend-scalper` (Private) — Universal Trend Scalper EA v1.0–v1.4, clearly labelled ARCHIVE / DEAD, pattern search closed. 19 root files (README + 5 `.mq5` + 5 `.ex5` + 3 `.set` + 5 per-version READMEs) + `reports/` (5 compile reports + 40 backtest reports, all versions 0 errors / 0 warnings).
+  - Best in-sample: config E (XAUUSD M5, 2026-08-08→2026-11-08) **+$1,889.30**, 1,296 trades, 67.90% win, PF 1.05, MaxDD $3,390.30; variant D **+$2,131.50**, 1,323 trades, 67.95%, PF 1.05, MaxDD $3,106.30.
+  - Out-of-sample (2026-05-08→2026-08-08) EVERY variant lost: E −$441.10, D −$1,181.80 (worst of the four), B −$338.70, C −$617.80. The edge did not survive unseen data. The planned 15-run sweep was STOPPED after D failed OOS (curve-fitting guard); forward demo testing proposed, not started.
+  - ADX slope filter made things worse (A→B −$2,119.80); profit concentrated in SELLs, Asian/US sessions and August — fragile, possibly overfit. Cost headroom ~$1.46–$1.61/trade.
+  - Note: the demo account number was redacted to `<your-demo-login>` in the 3 report files that contained it; no credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
+- **PERFORMANCE.md:** no change — an archive adds no profit row.
+- **Next:** archive family Strategy Lab (9 Dec).
