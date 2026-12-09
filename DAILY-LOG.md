@@ -134,3 +134,12 @@ Append-only. One entry per day: what was uploaded or verified, the result, and t
   - Note: the demo account number was redacted to `<your-demo-login>` in the 3 report files that contained it; no credential in any uploaded file. README carries the AVX2 warning + in-sample 2026 / never-traded-live caveat.
 - **PERFORMANCE.md:** no change — an archive adds no profit row.
 - **Next:** archive family Strategy Lab (9 Dec).
+
+
+## Day 15 — 9 Dec 2026: PRIVATE `strategy-lab-ea` — Strategy Lab EA v1.0/v1.1, ARCHIVE / ALL LOSING
+
+Uploaded https://github.com/Sahir-Silvia/strategy-lab-ea (Private, verified): 8 root files (StrategyLabEA-v1.0/v1.1 .mq5 + .ex5, 2 compile reports, README, v1.1-ex5-info.txt) + reports/ (112 files: 109 per-run backtest reports + 3 stage summaries). Commits: ef45df5 (root), d1f0f58 (reports batch 1, 64 files), e73fa29 (reports batch 2, 48 files).
+
+Verified result — NO EDGE DEMONSTRATED: 12 classic strategies, 72 Stage 1 runs (22/72 positive in-sample). Top 3 in-sample — EMA_CROSS XAUUSD M15 +$1,578.90 (191 tr, PF 1.40), MA_CROSS Step M15 +$1,009.34 (190 tr, PF 1.25), MACD_RSI XAUUSD M15 +$1,372.05 (210 tr, PF 1.29) — ALL FAILED out-of-sample: EMA_CROSS −$828.70 (PF 0.79), MA_CROSS −$90.87 (PF 0.98), MACD_RSI −$605.95 (PF 0.90). Stage 3 tuning also failed OOS (best tuned MACD_RSI RSI 55–75: in-sample +$1,795.15, OOS −$615.20). Stage 4 money management (v1.1, martingale R1 / grid R2) also failed OOS (EMA R1: in-sample +$2,865.35, OOS −$396.05, PF 0.84). Stop rule applied — no further tuning of these configs. No preset issued, no forward demo proposed. No .set files exist (presets only for OOS passers).
+
+PERFORMANCE.md unchanged (archive adds no profit row). Next step: Day 16 — Nova Trend EA archive (next archive family).
