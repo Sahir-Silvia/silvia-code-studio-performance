@@ -143,3 +143,15 @@ Uploaded https://github.com/Sahir-Silvia/strategy-lab-ea (Private, verified): 8 
 Verified result — NO EDGE DEMONSTRATED: 12 classic strategies, 72 Stage 1 runs (22/72 positive in-sample). Top 3 in-sample — EMA_CROSS XAUUSD M15 +$1,578.90 (191 tr, PF 1.40), MA_CROSS Step M15 +$1,009.34 (190 tr, PF 1.25), MACD_RSI XAUUSD M15 +$1,372.05 (210 tr, PF 1.29) — ALL FAILED out-of-sample: EMA_CROSS −$828.70 (PF 0.79), MA_CROSS −$90.87 (PF 0.98), MACD_RSI −$605.95 (PF 0.90). Stage 3 tuning also failed OOS (best tuned MACD_RSI RSI 55–75: in-sample +$1,795.15, OOS −$615.20). Stage 4 money management (v1.1, martingale R1 / grid R2) also failed OOS (EMA R1: in-sample +$2,865.35, OOS −$396.05, PF 0.84). Stop rule applied — no further tuning of these configs. No preset issued, no forward demo proposed. No .set files exist (presets only for OOS passers).
 
 PERFORMANCE.md unchanged (archive adds no profit row). Next step: Day 16 — Nova Trend EA archive (next archive family).
+
+## 2026-12-10 — Day 16
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since 9 Dec 2026. **Nothing appended to the queue.**
+- **Private repo #10 uploaded:** `nova-trend-ea` (Private) — Nova Trend EA v1.0, clearly labelled ARCHIVE / ALL LOSING. 4 root files (README + NOVA-PROJECT-README + `.mq5` + `.ex5`) + `reports/` (2 stage summaries + 24 per-run backtest reports + compile report + unit-test leg report).
+  - Compile 0 errors / 0 warnings, 2609 ms, cpu='AVX2 + FMA3' (MetaEditor F7, Wine 11.6). Unit tests: hand-calculated vs independent Python reference 30/30 PASS; EA leg 45,828 signals checked, 0 mismatches. Zero built-in indicator calls (grep proof).
+  - Stage 5 (XAUUSD / EURUSD / Step Index × M5/M15, 2026-08-08 → 2026-11-08, $10,000 demo): only 1 of 12 runs positive — NVP-2F XAUUSD M5 **+$505.92** (680 trades, PF 1.03) — and it **fails the predeclared month rule** (Aug +$1,288.88 = 254.8% of net). All other 2F runs negative (−$35.65 to −$1,031.33); all 3F runs negative or zero trades. Sum of the 12 runs: **−$4,061.09**. Zero candidates.
+  - Stage 5B (Boom 500 / Crash 500 × M1/M5/M15, same period, lot 0.20): all 12 runs negative or zero; best 2F Crash M15 −$182.96 (PF 0.89). M1 win rates only ~37–38% vs ~66.7% break-even for 2:1 SL:TP; M1 spread filter blocked ~90% of signals; 3F zero signals on M5/M15 both symbols. Zero candidates.
+  - Verdict: **NO EDGE DEMONSTRATED — 0 of 24 runs is a candidate.** Stop rule applied: no out-of-sample run, no tick modelling, no forward demo, no tuning. No `.set` file exists for this EA.
+  - Note: the demo account number was redacted to `<your-demo-login>` in the 2 files that contained it; no credential in any uploaded file.
+- **PERFORMANCE.md:** no change — an archive adds no profit row.
+- **Next:** archive family S&R Zone (11 Dec).
