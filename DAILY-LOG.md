@@ -155,3 +155,8 @@ PERFORMANCE.md unchanged (archive adds no profit row). Next step: Day 16 — Nov
   - Note: the demo account number was redacted to `<your-demo-login>` in the 2 files that contained it; no credential in any uploaded file.
 - **PERFORMANCE.md:** no change — an archive adds no profit row.
 - **Next:** archive family S&R Zone (11 Dec).
+
+
+## 2026-12-11 — Day 17
+
+Day 17 — 11 Dec 2026: PRIVATE sr-zone-ea-shved — S&R Zone EA (Shved) archive, GATE NOT PASSED. 8 root files (README + SRZoneEA .mq5/.ex5 + Standalone v1.0 .mq5/.ex5 + ShvedZoneEngine.mqh + Phase A report + radius correction) + reports/ (15 tester log segments, commit 1857e56). Phase A (2026-08-08 → 2026-11-07, 92 days, real ticks, $10,000 demo): NO cell passes the gate — best Step Index M15 Mode B +$88.12, 65 trades, PF ~1.19 (gate 1.20), month rule fail (Sep ~+$105 = 119% of net); Boom/Crash M5 0 trades (all signals spread-blocked). No .set file exists. PERFORMANCE.md unchanged (archive adds no profit row). Next step: Market Structure archive (Day 18).
