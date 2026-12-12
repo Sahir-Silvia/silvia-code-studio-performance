@@ -160,3 +160,9 @@ PERFORMANCE.md unchanged (archive adds no profit row). Next step: Day 16 — Nov
 ## 2026-12-11 — Day 17
 
 Day 17 — 11 Dec 2026: PRIVATE sr-zone-ea-shved — S&R Zone EA (Shved) archive, GATE NOT PASSED. 8 root files (README + SRZoneEA .mq5/.ex5 + Standalone v1.0 .mq5/.ex5 + ShvedZoneEngine.mqh + Phase A report + radius correction) + reports/ (15 tester log segments, commit 1857e56). Phase A (2026-08-08 → 2026-11-07, 92 days, real ticks, $10,000 demo): NO cell passes the gate — best Step Index M15 Mode B +$88.12, 65 trades, PF ~1.19 (gate 1.20), month rule fail (Sep ~+$105 = 119% of net); Boom/Crash M5 0 trades (all signals spread-blocked). No .set file exists. PERFORMANCE.md unchanged (archive adds no profit row). Next step: Market Structure archive (Day 18).
+
+## Day 18 — 12 Dec 2026
+
+- Uploaded PRIVATE `market-structure-ea` — Market Structure EA v1.25, clearly labelled ARCHIVE / NO EDGE DEMONSTRATED, frozen 7 Nov 2026. 7 root files (README + .mq5 + .ex5 + frozen-spec index + build report + development & validation research reports) + `reports/` (30 files: build reports V1–V25, four frozen spec documents, recovery tests).
+- Verified result: compile 0 errors / 0 warnings, 3943 ms; recovery harness 763/763 checks; runner verify 474/474. Development research: only R5 positive (+$0.60, 7 trades); Validation: no round profitable (R3 −$0.40, R5 −$1.00, R1/R7/R8 zero trades). Trade counts far too small for any profitability conclusion; Test split never run; never traded live.
+- Next step: Day 19 — PRIVATE `steadymove-halftrend-pro` indicator archive.
