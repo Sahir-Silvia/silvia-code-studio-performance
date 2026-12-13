@@ -166,3 +166,7 @@ Day 17 — 11 Dec 2026: PRIVATE sr-zone-ea-shved — S&R Zone EA (Shved) archive
 - Uploaded PRIVATE `market-structure-ea` — Market Structure EA v1.25, clearly labelled ARCHIVE / NO EDGE DEMONSTRATED, frozen 7 Nov 2026. 7 root files (README + .mq5 + .ex5 + frozen-spec index + build report + development & validation research reports) + `reports/` (30 files: build reports V1–V25, four frozen spec documents, recovery tests).
 - Verified result: compile 0 errors / 0 warnings, 3943 ms; recovery harness 763/763 checks; runner verify 474/474. Development research: only R5 positive (+$0.60, 7 trades); Validation: no round profitable (R3 −$0.40, R5 −$1.00, R1/R7/R8 zero trades). Trade counts far too small for any profitability conclusion; Test split never run; never traded live.
 - Next step: Day 19 — PRIVATE `steadymove-halftrend-pro` indicator archive.
+
+## Day 19 — 13 Dec 2026: Steadymove HalfTrend Pro v1.05 (Private)
+
+Uploaded PRIVATE `steadymove-halftrend-pro` — HalfTrend indicator v1.05, published on MQL5 Market 25 Nov 2026 as product 211376 (FREE), validation PASSED 0 errors. QA: forward oracle 6688/6688, arrow alignment 0 mismatches, MTF 178/178, 12:00 cases 37/37. No profit claim — indicator, not an EA; Combo10 found no profitable edge on Step/Crash/Boom. Next: Steadymove SuperTrend Pro v1.05.
