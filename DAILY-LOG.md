@@ -170,3 +170,13 @@ Day 17 — 11 Dec 2026: PRIVATE sr-zone-ea-shved — S&R Zone EA (Shved) archive
 ## Day 19 — 13 Dec 2026: Steadymove HalfTrend Pro v1.05 (Private)
 
 Uploaded PRIVATE `steadymove-halftrend-pro` — HalfTrend indicator v1.05, published on MQL5 Market 25 Nov 2026 as product 211376 (FREE), validation PASSED 0 errors. QA: forward oracle 6688/6688, arrow alignment 0 mismatches, MTF 178/178, 12:00 cases 37/37. No profit claim — indicator, not an EA; Combo10 found no profitable edge on Step/Crash/Boom. Next: Steadymove SuperTrend Pro v1.05.
+
+
+## 2026-12-14 — Day 20 (upload blocked)
+
+- **New-build check (before picking the item):** scanned `sr-reverse-ea/` and all MQL5 goal folders — no `.mq5`/`.ex5` modified since the 13 Dec run. Range Break EA is still in active development and already queued. **Nothing appended to the queue.**
+- **Today's item NOT completed:** `steadymove-supertrend-pro` — Steadymove SuperTrend Pro v1.05 indicator (Combo10 Pro Phase 1), MQL5 Market product 211382, FREE, validation PASSED 0 errors in ~51s; QA: forward oracle 6688/6688, arrow alignment 0 mismatches, MTF 116/116, 12:00 cases 26/26. No profit claim — indicator, not an EA.
+  - The PRIVATE repo was created (description set, visibility Private verified) but the browser file transfer failed for every file in four attempts; GitHub showed no error and no commit was made, so the repo is still empty. The package (7 root files + screenshots/ 9 + qa-evidence/ 6, demo login redacted) is ready locally.
+  - The queue item stays UNCHECKED and will be retried first on the next run — no skipping ahead.
+- **PERFORMANCE.md:** no change — an indicator adds no profit row, and nothing was uploaded today.
+- **Next:** retry `steadymove-supertrend-pro` upload into the existing empty private repo.
