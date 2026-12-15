@@ -180,3 +180,7 @@ Uploaded PRIVATE `steadymove-halftrend-pro` — HalfTrend indicator v1.05, publi
   - The queue item stays UNCHECKED and will be retried first on the next run — no skipping ahead.
 - **PERFORMANCE.md:** no change — an indicator adds no profit row, and nothing was uploaded today.
 - **Next:** retry `steadymove-supertrend-pro` upload into the existing empty private repo.
+
+## Day 20 — 15 Dec 2026
+- Uploaded PRIVATE `steadymove-supertrend-pro` — Steadymove SuperTrend Pro v1.05 indicator (Combo10 Pro Phase 1), published on MQL5 Market 25 Nov 2026 as product 211382 (FREE, validation PASSED 0 errors in ~51s). 7 root files (.mq5/.ex5 X64 Regular, description, reports, logo) + screenshots/ (9 files) + qa-evidence/ (6 files). QA: forward oracle 6688/6688, arrow alignment 0 mismatches, MTF 116/116, 12:00 cases 26/26. No profit claim — indicator, not an EA; Combo10 found no profitable edge. (14 Dec attempt created the empty private repo but file transfer failed; completed today.)
+- Next: `range-break-ea` (numbers to be re-verified at upload time).
