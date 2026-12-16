@@ -184,3 +184,8 @@ Uploaded PRIVATE `steadymove-halftrend-pro` — HalfTrend indicator v1.05, publi
 ## Day 20 — 15 Dec 2026
 - Uploaded PRIVATE `steadymove-supertrend-pro` — Steadymove SuperTrend Pro v1.05 indicator (Combo10 Pro Phase 1), published on MQL5 Market 25 Nov 2026 as product 211382 (FREE, validation PASSED 0 errors in ~51s). 7 root files (.mq5/.ex5 X64 Regular, description, reports, logo) + screenshots/ (9 files) + qa-evidence/ (6 files). QA: forward oracle 6688/6688, arrow alignment 0 mismatches, MTF 116/116, 12:00 cases 26/26. No profit claim — indicator, not an EA; Combo10 found no profitable edge. (14 Dec attempt created the empty private repo but file transfer failed; completed today.)
 - Next: `range-break-ea` (numbers to be re-verified at upload time).
+
+
+## Day 21 — 16 Dec 2026: range-break-ea (Private) — queue complete
+
+Uploaded PRIVATE `range-break-ea`: Range Break EA v1.8.11-Recovery (compile 0 errors, 3 accepted warnings), clearly labelled ARCHIVE / PROJECT STOPPED. Model 1 backtests looked strong (T2 final +$5,423.50) but Model 4 real ticks invalidated the edge for T2/T14/T13 (stop-loss fills far beyond SL on tick jumps; worst loss -$701.92 vs ~$25 planned); only T5 stayed positive (validation +$421.29, final +$216.84). Project stopped 14 Dec 2026; never traded live. This was the last item in the upload queue — all repos are now uploaded.
